@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08051b">
+<meta name="description" content="VISMITHA S — Computer Science Student. Exploring Technology, Creating Possibilities.">
+<title>VISMITHA S | Cosmic Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08051b;--panel:rgba(22,17,54,.62);--text:#f7f3ff;--muted:#b9b0d5;--line:rgba(190,160,255,.2);--pink:#ff65c8;--blue:#66d9ff;--violet:#a78bfa;--shadow:0 20px 70px #0008}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:85px}body{font-family:'Space Grotesk',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;cursor:none}body.light{--bg:#f3efff;--panel:rgba(255,255,255,.72);--text:#20153d;--muted:#655b7e;--line:rgba(100,70,160,.2);--shadow:0 20px 60px #56408022}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-3;pointer-events:none;background:radial-gradient(ellipse at 20% 20%,#28105a 0,transparent 38%),radial-gradient(ellipse at 80% 35%,#151c59 0,transparent 35%),radial-gradient(ellipse at 50% 90%,#321044 0,transparent 42%),#08051b}
+body.light #stars{filter:brightness(1.8) saturate(.65);opacity:.35}
+.nebula{position:fixed;width:55vw;height:55vw;border-radius:50%;filter:blur(90px);opacity:.13;z-index:-2;pointer-events:none;background:#8c35ff;top:15%;left:20%;animation:nebula 16s ease-in-out infinite alternate}@keyframes nebula{to{transform:translate(25vw,10vh) scale(1.25);background:#ff38b8}}
+#cursor{position:fixed;width:17px;height:17px;border:1px solid var(--blue);border-radius:50%;pointer-events:none;z-index:99;transform:translate(-50%,-50%);box-shadow:0 0 18px var(--blue);transition:width .2s,height .2s}
+#cursor-dot{position:fixed;width:4px;height:4px;border-radius:50%;background:var(--pink);pointer-events:none;z-index:100;transform:translate(-50%,-50%)}
+header{position:fixed;z-index:20;top:0;width:100%;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(180deg,#08051be8,transparent);backdrop-filter:blur(12px)}
+.logo{font:700 1.15rem Orbitron;color:var(--text);letter-spacing:2px}.logo span{color:var(--pink)}
+nav{display:flex;gap:24px;align-items:center}nav a{font-size:.82rem;color:var(--muted);text-decoration:none;transition:.25s}nav a:hover{color:var(--blue)}.nav-actions{display:flex;gap:10px;align-items:center}
+.icon-btn,.menu-btn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:50%;width:39px;height:39px;cursor:pointer}
+.menu-btn{display:none;border-radius:10px}
+section{padding:110px 8%;position:relative}.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding-top:130px;overflow:hidden}
+.hero-inner{max-width:900px;position:relative;z-index:2}.eyebrow{color:var(--blue);font:600 .72rem Orbitron;letter-spacing:4px;text-transform:uppercase;margin-bottom:22px}
+h1{font:800 clamp(3.1rem,10vw,7.8rem) Orbitron;letter-spacing:-4px;line-height:1.08;background:linear-gradient(100deg,#fff 10%,#b7a0ff 42%,#ff72ca 75%,#74e6ff);background-clip:text;color:transparent;filter:drop-shadow(0 0 24px #9c5cff55)}
+.hero h2{font-size:clamp(1.15rem,3vw,1.7rem);font-weight:500;margin:22px 0 12px}.tagline{color:var(--muted);font-size:1.1rem;letter-spacing:1px}
+.hero-buttons{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:700;font-size:.9rem;color:white;background:linear-gradient(100deg,#7854e8,#d34cbd);box-shadow:0 0 28px #a04dff55;border:1px solid #ffffff35;transition:.3s;cursor:pointer}
+.btn:hover{transform:translateY(-4px);box-shadow:0 0 35px #c05dff99}.btn.secondary{background:transparent;border:1px solid var(--blue);color:var(--text)}
+.planet{position:absolute;border-radius:50%;filter:drop-shadow(0 0 28px #a45dff77);animation:float 8s ease-in-out infinite}
+.planet.one{width:115px;height:115px;left:9%;top:26%;background:radial-gradient(circle at 30% 28%,#ffb2e6,#a04de0 45%,#34145f 75%);box-shadow:inset -15px -15px 25px #14072d}
+.planet.two{width:70px;height:70px;right:13%;top:24%;background:radial-gradient(circle at 30% 30%,#b5f6ff,#3c75c9 55%,#14204b);animation-delay:-3s}
+.planet.three{width:48px;height:48px;right:22%;bottom:17%;background:radial-gradient(circle at 30% 30%,#fff0a6,#ed7d8d 55%,#5d245f);animation-delay:-5s}
+.ring{position:absolute;width:155px;height:45px;border:2px solid #d7a8ff99;border-radius:50%;transform:rotate(-25deg);left:-20px;top:36px}
+@keyframes float{50%{transform:translateY(-22px) rotate(8deg)}}
+.scroll{position:absolute;bottom:28px;color:var(--muted);font-size:.72rem;letter-spacing:3px}
+.section-title{font:700 clamp(1.8rem,4vw,3rem) Orbitron;text-align:center;margin-bottom:12px}.section-title span{color:var(--pink)}.section-sub{text-align:center;color:var(--muted);margin-bottom:48px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1100px;margin:auto}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:27px;backdrop-filter:blur(18px);box-shadow:var(--shadow);transition:transform .35s,border-color .35s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-7px);border-color:#c18cff88}.card:before{content:"";position:absolute;inset:-1px;background:linear-gradient(120deg,transparent,#b16cff12,transparent);pointer-events:none}
+.card h3{font:600 1.08rem Orbitron;margin-bottom:15px;color:var(--blue)}.card p,.card li{color:var(--muted);line-height:1.75}.card p+p{margin-top:12px}
+.about-layout{max-width:1050px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.quote{font:600 1.25rem Orbitron;line-height:1.6;color:var(--pink)}
+.interests{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;max-width:1100px;margin:auto}
+.interest{padding:18px 12px;text-align:center;border:1px solid var(--line);background:var(--panel);border-radius:16px;color:var(--muted);transition:.3s}.interest:hover{transform:translateY(-5px);color:var(--text);box-shadow:0 0 22px #9c55ff33}.interest b{display:block;font-size:1.4rem;margin-bottom:8px}
+.skill-groups{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.skill-list{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:9px 13px;border:1px solid #9b7be955;border-radius:20px;color:var(--text);font-size:.9rem;background:#8d5cff12}.skill:after{content:" ✦";color:var(--pink)}
+.project-card{min-height:260px;display:flex;flex-direction:column}.project-card .tag{font-size:.75rem;color:var(--pink);letter-spacing:2px;margin-bottom:12px}.project-card .btn{margin-top:auto;align-self:flex-start}
+.badges{display:flex;flex-wrap:wrap;gap:12px}.badge{border:1px solid var(--line);padding:13px 16px;border-radius:14px;background:linear-gradient(120deg,#8858ff19,#ff65c819);color:var(--text)}
+.edu{max-width:850px;margin:auto}.edu-item{border-left:2px solid var(--pink);padding:4px 0 25px 25px;position:relative}.edu-item:before{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--blue);left:-7px;top:5px;box-shadow:0 0 15px var(--blue)}
+.contact{max-width:800px;margin:auto;text-align:center}.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:28px}.contact-links a{color:var(--text);text-decoration:none;border:1px solid var(--line);background:var(--panel);padding:14px 18px;border-radius:14px;transition:.25s}.contact-links a:hover{border-color:var(--pink);transform:translateY(-4px)}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--line);font-size:.85rem}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:translateY(0)}
+#top{position:fixed;right:22px;bottom:22px;z-index:15;display:none}
+@media(max-width:850px){nav{gap:12px}nav a{font-size:.72rem}.interests{grid-template-columns:repeat(2,1fr)}.skill-groups{grid-template-columns:1fr}.about-layout{grid-template-columns:1fr}}
+@media(max-width:650px){body{cursor:auto}#cursor,#cursor-dot{display:none}header{padding:13px 5%}.menu-btn{display:block}nav{display:none;position:absolute;top:65px;left:5%;right:5%;padding:18px;background:#100b2c;border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:flex-start}nav.open{display:flex}section{padding:85px 6%}.grid{grid-template-columns:1fr}.planet.one{width:75px;height:75px;left:3%;top:20%}.planet.two{width:48px;height:48px;right:5%;top:19%}.planet.three{right:8%;bottom:12%}.hero{min-height:92vh}.hero h1{letter-spacing:-2px}.scroll{bottom:15px}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas><div class="nebula"></div><div id="cursor"></div><div id="cursor-dot"></div>
+<header><a class="logo" href="#home" style="text-decoration:none">V<span>.</span>S</a>
+<nav id="nav"><a href="#about">ABOUT</a><a href="#interests">INTERESTS</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a></nav>
+<div class="nav-actions"><button class="icon-btn" id="theme" aria-label="Toggle theme">☼</button><button class="menu-btn" id="menu" aria-label="Open menu">☰</button></div></header>
+<main>
+<section class="hero" id="home"><div class="planet one"><span class="ring"></span></div><div class="planet two"></div><div class="planet three"></div>
+<div class="hero-inner"><div class="eyebrow">✦ WELCOME TO MY UNIVERSE ✦</div><h1>VISMITHA S</h1><h2>Computer Science Student</h2><p class="tagline">“Exploring Technology, Creating Possibilities.”</p>
+<div class="hero-buttons"><a class="btn" href="#about">✧ Explore My Universe</a><a class="btn secondary" href="#contact">↓ Resume — Coming Soon</a></div></div><div class="scroll">SCROLL TO EXPLORE ↓</div></section>
+<section id="about"><h2 class="section-title reveal">ABOUT <span>ME</span></h2><p class="section-sub reveal">A curious mind in a universe of possibilities</p>
+<div class="about-layout"><article class="card reveal"><h3>HELLO, EXPLORER!</h3><p>Hello! I am Vismitha S, a first-year Computer Science and Engineering student at KPR Institute of Engineering and Technology.</p><p>I am passionate about programming, technology and innovation. I enjoy exploring new technologies and developing my technical skills.</p></article><article class="card reveal"><h3>MY CAREER GOAL</h3><p>My career goal is to become a skilled software engineer by developing strong programming and problem-solving skills. I aim to explore emerging technologies such as Artificial Intelligence, Web Development, and Cloud Computing. I aspire to create innovative solutions, work on real-world projects, and continuously improve my technical knowledge while making a positive impact through technology.</p></article></div></section>
+<section id="interests"><h2 class="section-title reveal">MY <span>INTERESTS</span></h2><p class="section-sub reveal">The things that keep my curiosity orbiting</p><div class="interests">
+<div class="interest reveal"><b>⌘</b>Programming and Software Development</div><div class="interest reveal"><b>⌁</b>Web Development</div><div class="interest reveal"><b>✧</b>Artificial Intelligence and Machine Learning</div><div class="interest reveal"><b>☁</b>Cloud Computing</div><div class="interest reveal"><b>✦</b>Exploring New Technologies</div><div class="interest reveal"><b>◇</b>Creative Problem-Solving</div><div class="interest reveal"><b>🚀</b>Building Innovative Projects</div><div class="interest reveal"><b>∞</b>Continuous Learning and Skill Development</div></div></section>
+<section id="skills"><h2 class="section-title reveal">TECHNICAL <span>SKILLS</span></h2><p class="section-sub reveal">Tools and abilities in my growing toolkit</p><div class="skill-groups">
+<article class="card reveal"><h3>⌘ PROGRAMMING</h3><div class="skill-list"><span class="skill">C</span><span class="skill">C++</span><span class="skill">Python</span><span class="skill">HTML (Beginner)</span></div></article>
+<article class="card reveal"><h3>⚙ TOOLS</h3><div class="skill-list"><span class="skill">Git</span><span class="skill">GitHub</span><span class="skill">VS Code</span></div></article>
+<article class="card reveal"><h3>✧ SOFT SKILLS</h3><div class="skill-list"><span class="skill">Communication Skills</span><span class="skill">Teamwork</span><span class="skill">Time Management</span><span class="skill">Quick Learning</span></div></article></div></section>
+<section id="projects"><h2 class="section-title reveal">MY <span>PROJECTS</span></h2><p class="section-sub reveal">Ideas taking shape in the digital universe</p><div class="grid">
+<article class="card project-card reveal"><div class="tag">PROJECT 01 · IOT</div><h3>SMART MOTOR GUARD</h3><p>SMART MOTOR GUARD is an IoT-based motor health monitoring system designed to continuously monitor the condition and performance of a DC motor.</p><p><strong>Focus:</strong> IoT · Motor Health Monitoring · Embedded Systems</p><a class="btn" href="https://github.com/Vismitha1411" target="_blank" rel="noopener">View GitHub ↗</a></article>
+<article class="card project-card reveal"><div class="tag">PROJECT 02 · WEB DEVELOPMENT</div><h3>SMART INDIA HACKATHON</h3><p>A web development concept focused on bridging the gap between students and companies by connecting students' skills with suitable job opportunities.</p><p><strong>Focus:</strong> Web Development · Student-Career Connection</p></article></div></section>
+<section id="certifications"><h2 class="section-title reveal">CERTIFICATIONS & <span>ACHIEVEMENTS</span></h2><p class="section-sub reveal">Milestones on my learning journey</p><div class="card reveal" style="max-width:950px;margin:auto"><div class="badges"><span class="badge">✦ MATLAB Onramp</span><span class="badge">✦ Simulink Onramp</span><span class="badge">✦ AWS Cloud Practitioner Essentials</span><span class="badge">✦ NSS</span><span class="badge">✦ Copyright and Trademark Workshop</span></div></div></section>
+<section id="education"><h2 class="section-title reveal">MY <span>EDUCATION</span></h2><p class="section-sub reveal">The foundation of my journey</p><div class="card edu reveal">
+<div class="edu-item"><h3>KPR Institute of Engineering and Technology</h3><p>Computer Science and Engineering · First Year</p><p>Expected Graduation: 2030</p></div>
+<div class="edu-item"><h3>SRC Memorial Matric Higher Secondary School</h3><p>10th Percentage: 98.2% · 12th Percentage: 95.16%</p></div><p style="color:var(--muted)">📍 Coimbatore, Tamil Nadu</p></div></section>
+<section id="contact"><h2 class="section-title reveal">CONTACT <span>ME</span></h2><p class="section-sub reveal">Let’s connect across the digital universe</p><div class="contact reveal"><p style="color:var(--muted)">Have an idea, opportunity or project to discuss? Reach out through any of these links.</p><div class="contact-links"><a href="mailto:vismithas14@gmail.com">✉ Email</a><a href="https://www.linkedin.com/in/vismitha-s-635943436/" target="_blank" rel="noopener">in LinkedIn ↗</a><a href="https://github.com/Vismitha1411" target="_blank" rel="noopener">⌘ GitHub ↗</a></div></div></section>
+</main><footer>© 2026 VISMITHA S · Crafted among the stars ✦</footer><a id="top" class="btn" href="#home" aria-label="Back to top">↑</a>
+<script>
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');let stars=[];
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);stars=Array.from({length:Math.min(180,Math.floor(innerWidth/7))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.6+.25,a:Math.random(),s:Math.random()*.018+.003}))}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);stars.forEach(s=>{s.a+=s.s;if(s.a>1||s.a<.15)s.s*=-1;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(225,218,255,${s.a})`;ctx.shadowBlur=8;ctx.shadowColor='#b99aff';ctx.fill()});requestAnimationFrame(draw)}addEventListener('resize',resize);resize();draw();
+const cursor=document.getElementById('cursor'),dot=document.getElementById('cursor-dot');addEventListener('mousemove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px'});
+document.querySelectorAll('a,button').forEach(el=>{el.addEventListener('mouseenter',()=>{cursor.style.width='30px';cursor.style.height='30px'});el.addEventListener('mouseleave',()=>{cursor.style.width='17px';cursor.style.height='17px'})});
+document.getElementById('theme').onclick=()=>document.body.classList.toggle('light');
+document.getElementById('menu').onclick=()=>document.getElementById('nav').classList.toggle('open');
+document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>document.getElementById('nav').classList.remove('open'));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const topBtn=document.getElementById('top');addEventListener('scroll',()=>topBtn.style.display=scrollY>500?'inline-flex':'none');
+</script>
+</body></html>
